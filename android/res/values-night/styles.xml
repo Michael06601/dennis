@@ -1,0 +1,1 @@
+<resources><style name="Dennis" parent="android:Theme.Material.NoActionBar"><item name="android:windowBackground">#1c0a12</item><item name="android:statusBarColor">#c92f48</item><item name="android:navigationBarColor">#1c0a12</item></style></resources>
