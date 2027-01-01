@@ -37,7 +37,7 @@ These rules are checked in code (`guard` in `android/local.js`), not only by the
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | The whole interface. Also runs as a web version backed by Claude |
+| `index.html` | The whole interface. Also runs as a web version |
 | `android/local.js` | Connects the interface to the model on the phone, and holds the safety rules |
 | `android/src/app/dennis/Brain.java` | Loads the model and streams answers |
 | `android/src/app/dennis/MainActivity.java` | WebView, model download and sharing from other apps |

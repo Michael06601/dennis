@@ -928,13 +928,13 @@ Reply with only this JSON, in simple words:
 Give 3 replies that are truly different from each other. "seen" is [] without screenshots. "stop" is "" when all is fine.`;
         // Error messages by code.
         const COPY = {
-          not_granted: 'Dennis needs your permission to ask Claude. Reload the page and tap Allow.',
-          rate_limited: 'Too many requests, or your Claude limit is used up. Try again later.',
-          session_expired: 'Sign in to Claude again, then retry.',
+          not_granted: 'Dennis needs your permission to use the AI. Reload the page and tap Allow.',
+          rate_limited: 'Too many requests, or your AI limit is used up. Try again later.',
+          session_expired: 'Sign in again, then retry.',
           image_rejected: 'That picture could not be read. Try another screenshot.',
           images_unavailable: 'Screenshots do not work here. Paste the text instead.',
-          refused: 'Claude would not answer this one. Change the message and try again.',
-          sampling_disabled: 'Claude is not available on this account.',
+          refused: 'The AI would not answer this one. Change the message and try again.',
+          sampling_disabled: 'The AI is not available on this account.',
         };
         // Requests replies and saves the result. A second call cancels the first.
         async function ask(tweak) {
@@ -946,7 +946,7 @@ Give 3 replies that are truly different from each other. "seen" is [] without sc
           if ($('msg').value.trim()) add(0);
           if (p === DEMO) return edit(null);
           if (!sample) {
-            $('status').textContent = 'Open this page signed in to Claude to get replies.';
+            $('status').textContent = 'Open this page signed in to get replies.';
             return;
           }
           if (!p.msgs.length && !shots.length && p.goal != 0) {
